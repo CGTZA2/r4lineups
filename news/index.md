@@ -14,6 +14,8 @@
 
 ## r4lineups 2.3.1
 
+CRAN release: 2026-11-09
+
 ### Breaking changes
 
 - [`make_bayes_curves()`](https://cgtza2.github.io/r4lineups/reference/make_bayes_curves.md)
