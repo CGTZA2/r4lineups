@@ -140,15 +140,29 @@ objective for comparison with published fits.
 
 # Research impact statement
 
-`r4lineups` has been publicly available through CRAN since 2018 and has been
-used in published eyewitness research, including analyses of eyewitness
-decision processes [@mansour2024; @mansour2025]. Version 2.3.0 substantially
-extends that established research tool while preserving the classical
-fairness functions used by earlier work. Its immediate scholarly contribution
-is a tested R workflow spanning lineup construction, identification outcomes,
-confidence, evidence, and competing process models. The package website,
-sixteen vignettes, example datasets, and the browser-based
-application also support teaching, method comparison, and applied review.
+Tredoux and Naylor jointly designed and developed the original `r4lineups`
+package. Since its release on CRAN in July 2018, at least seven peer-reviewed
+articles by researchers outside the development team have cited the software.
+For example, @palu2024 used `r4lineups` to calculate Tredoux's $E$ from
+identifications made when the target was absent. They then used the resulting
+effective lineup sizes to estimate how often witnesses would have selected
+an innocent suspect. Other applications include studies of pre-event
+instructions and face recognition [@baldassari2023; @ramey2025], eyewitness
+decision processes [@mansour2024; @mansour2025], and how witnesses express
+confidence [@pennekampLexicon2026; @pennekampOrder2026].
+
+Conversations with users at conferences prompted us to add
+`ppv_range_by_confidence()` to the package. For each confidence level,
+researchers can now compare estimates of positive predictive value obtained
+using nominal lineup size, effective lineup size, or no correction
+[@fitzgerald2023]. This comparison shows how sensitive the estimated
+probability of a correct identification is to assumptions about the risk
+of selecting an innocent suspect.
+
+The [RStudio CRAN mirror](https://cranlogs.r-pkg.org/downloads/total/2018-07-18:2026-12-21/r4lineups)
+recorded 24,638 downloads from 18 July 2018 through 21 December 2026,
+including 23,529 before the release of version 2.3.0 on 2 November 2026.
+These counts include repeat downloads and may include automated installations.
 
 # AI usage disclosure
 
